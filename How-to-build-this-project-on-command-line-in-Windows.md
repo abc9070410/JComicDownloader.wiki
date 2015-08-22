@@ -28,7 +28,7 @@
 7. 開啟命令提示字元視窗，進入到JcomicDownloader專案路徑，鍵入 `"剛剛的Maven路徑\bin\mvn" package` (ex. `"C:\MY\DEV\apache-maven-3.3.3\bin\mvn" package`)，便會開始編譯連結並下載相依函式庫。
 ![](https://github.com/abc9070410/JComicDownloader/raw/gh-pages/screenshot/How_to_build_this_project_on_command_line_in_Windows/20150821_JCD_Maven_10.PNG)
 
-8. 編譯完成會顯示成功並產生jar檔。
+8. 編譯完成會顯示成功並產生jar檔，預設位於target資料夾內。
 ![](https://github.com/abc9070410/JComicDownloader/raw/gh-pages/screenshot/How_to_build_this_project_on_command_line_in_Windows/20150821_JCD_Maven_11.PNG)
 
 8. 欲執行jar檔並調適除錯，可鍵入 `java -cp target/JComicDownloader-v5.21-SNAPSHOT.jar jcomicdownloader.ComicDownGUI`
