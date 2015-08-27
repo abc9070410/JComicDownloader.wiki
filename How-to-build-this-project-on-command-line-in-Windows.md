@@ -32,7 +32,7 @@
 ![](https://github.com/abc9070410/JComicDownloader/raw/gh-pages/screenshot/How_to_build_this_project_on_command_line_in_Windows/20150821_JCD_Maven_11.PNG)
 
 8. 欲執行jar檔並調適除錯，可先跳轉到target資料夾(鍵入 `cd target`)，再鍵入 `java JComicDownloader-v5.21-SNAPSHOT.jar`
-![](https://github.com/abc9070410/JComicDownloader/raw/gh-pages/screenshot/How_to_build_this_project_on_command_line_in_Windows/20150821_JCD_Maven_12.PNG)
+![](https://github.com/abc9070410/JComicDownloader/raw/gh-pages/screenshot/How_to_build_this_project_on_command_line_in_Windows/20150821_JCD_Maven_12_2.PNG)
 
 9. 很快JComicDownloader執行起來，接下來就能進行測試了。
 ![](https://github.com/abc9070410/JComicDownloader/raw/gh-pages/screenshot/How_to_build_this_project_on_command_line_in_Windows/20150821_JCD_Maven_13.PNG)
